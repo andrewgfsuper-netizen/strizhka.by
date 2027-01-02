@@ -1,0 +1,26 @@
+{
+  "name": "Strizhka.by — Умный поиск и запись в салоны Минска",
+  "short_name": "Strizhka.by",
+  "description": "Быстрый поиск свободного мастера по грейду, услуге и расстоянию с маршрутом на карте в Минске",
+  "lang": "ru-BY",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#111827",
+  "categories": ["beauty", "lifestyle", "navigation"],
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

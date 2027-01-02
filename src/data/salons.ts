@@ -1,0 +1,586 @@
+import { Salon } from '@/types/salon';
+
+export const SALONS: Salon[] = [
+  {
+    id: 'salon-nemiga-01',
+    name: 'Cut & Craft Немига',
+    type: 'Барбершоп',
+    district: 'Немига',
+    address: 'ул. Немига, 12',
+    coordinates: { lat: 53.9038, lng: 27.5514 },
+    rating: 4.9,
+    reviewsCount: 142,
+    photoUrl: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80',
+    masters: [
+      {
+        id: 'm-nem-1',
+        name: 'Артём Волков',
+        avatarUrl: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
+        grade: 'Арт-директор',
+        rating: 5.0,
+        specialization: 'Фейд, моделирование бороды, сложные формы',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 65, durationMinutes: 60 },
+          { name: 'Стрижка бороды', priceByn: 45, durationMinutes: 40 },
+          { name: 'Детская стрижка', priceByn: 40, durationMinutes: 40 },
+        ],
+        schedule: {
+          today: [
+            { time: '11:00', isAvailable: false },
+            { time: '13:30', isAvailable: true },
+            { time: '15:30', isAvailable: true },
+            { time: '18:00', isAvailable: false },
+            { time: '19:30', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '10:30', isAvailable: true },
+            { time: '12:00', isAvailable: true },
+            { time: '14:30', isAvailable: false },
+            { time: '17:00', isAvailable: true },
+          ],
+        },
+      },
+      {
+        id: 'm-nem-2',
+        name: 'Денис Ковалёв',
+        avatarUrl: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80',
+        grade: 'Топ-мастер',
+        rating: 4.8,
+        specialization: 'Классические стрижки и королевское бритьё',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 50, durationMinutes: 50 },
+          { name: 'Стрижка бороды', priceByn: 35, durationMinutes: 35 },
+        ],
+        schedule: {
+          today: [
+            { time: '10:00', isAvailable: true },
+            { time: '12:30', isAvailable: false },
+            { time: '14:00', isAvailable: true },
+            { time: '16:30', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '11:30', isAvailable: true },
+            { time: '13:00', isAvailable: true },
+            { time: '15:00', isAvailable: true },
+          ],
+        },
+      },
+    ],
+    reviews: [
+      {
+        id: 'rev-nem-1',
+        author: 'Максим П.',
+        rating: 5,
+        text: 'Отличный сервис на Немиге. Артём идеально подобрал фейд и поправил бороду.',
+        date: '14.12.2026',
+        masterName: 'Артём Волков',
+      },
+    ],
+  },
+  {
+    id: 'salon-center-02',
+    name: 'Atelier Pro Центральный',
+    type: 'Салон красоты',
+    district: 'Центр',
+    address: 'пр-т Независимости, 28',
+    coordinates: { lat: 53.9022, lng: 27.5618 },
+    rating: 4.8,
+    reviewsCount: 98,
+    photoUrl: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80',
+    masters: [
+      {
+        id: 'm-cen-1',
+        name: 'Екатерина Савченко',
+        avatarUrl: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80',
+        grade: 'Арт-директор',
+        rating: 4.9,
+        specialization: 'Женские стрижки и сложное окрашивание AirTouch',
+        services: [
+          { name: 'Женская стрижка', priceByn: 75, durationMinutes: 70 },
+          { name: 'Окрашивание', priceByn: 90, durationMinutes: 120 },
+        ],
+        schedule: {
+          today: [
+            { time: '12:00', isAvailable: true },
+            { time: '14:30', isAvailable: false },
+            { time: '17:00', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '10:00', isAvailable: true },
+            { time: '13:00', isAvailable: true },
+            { time: '16:00', isAvailable: true },
+          ],
+        },
+      },
+      {
+        id: 'm-cen-2',
+        name: 'Анна Морозова',
+        avatarUrl: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80',
+        grade: 'Мастер',
+        rating: 4.7,
+        specialization: 'Универсальный мастер, детские и женские стрижки',
+        services: [
+          { name: 'Женская стрижка', priceByn: 45, durationMinutes: 50 },
+          { name: 'Мужская стрижка', priceByn: 35, durationMinutes: 40 },
+          { name: 'Детская стрижка', priceByn: 25, durationMinutes: 30 },
+        ],
+        schedule: {
+          today: [
+            { time: '10:30', isAvailable: true },
+            { time: '13:00', isAvailable: true },
+            { time: '15:00', isAvailable: false },
+            { time: '18:30', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '11:00', isAvailable: true },
+            { time: '14:00', isAvailable: true },
+            { time: '17:30', isAvailable: true },
+          ],
+        },
+      },
+    ],
+    reviews: [
+      {
+        id: 'rev-cen-1',
+        author: 'Ольга К.',
+        rating: 5,
+        text: 'Окрашивание вышло именно таким, как я хотела. Очень уютная атмосфера.',
+        date: '19.12.2026',
+        masterName: 'Екатерина Савченко',
+      },
+    ],
+  },
+  {
+    id: 'salon-komarovka-03',
+    name: 'Barbers & Co Комаровка',
+    type: 'Барбершоп',
+    district: 'Комаровка',
+    address: 'ул. Веры Хоружей, 10',
+    coordinates: { lat: 53.9195, lng: 27.5791 },
+    rating: 4.7,
+    reviewsCount: 115,
+    photoUrl: 'https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80',
+    masters: [
+      {
+        id: 'm-kom-1',
+        name: 'Илья Громов',
+        avatarUrl: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=200&q=80',
+        grade: 'Топ-мастер',
+        rating: 4.8,
+        specialization: 'Кроп, помпадур, уход за бородой',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 45, durationMinutes: 50 },
+          { name: 'Стрижка бороды', priceByn: 30, durationMinutes: 30 },
+        ],
+        schedule: {
+          today: [
+            { time: '11:30', isAvailable: true },
+            { time: '13:00', isAvailable: false },
+            { time: '16:00', isAvailable: true },
+            { time: '19:00', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '10:00', isAvailable: true },
+            { time: '12:30', isAvailable: true },
+            { time: '15:30', isAvailable: false },
+          ],
+        },
+      },
+      {
+        id: 'm-kom-2',
+        name: 'Павел Литвинов',
+        avatarUrl: 'https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80',
+        grade: 'Мастер',
+        rating: 4.6,
+        specialization: 'Быстрые мужские и детские стрижки',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 30, durationMinutes: 40 },
+          { name: 'Детская стрижка', priceByn: 25, durationMinutes: 30 },
+          { name: 'Стрижка бороды', priceByn: 25, durationMinutes: 25 },
+        ],
+        schedule: {
+          today: [
+            { time: '10:00', isAvailable: true },
+            { time: '12:00', isAvailable: true },
+            { time: '14:30', isAvailable: true },
+            { time: '17:00', isAvailable: false },
+          ],
+          tomorrow: [
+            { time: '11:00', isAvailable: true },
+            { time: '13:30', isAvailable: true },
+            { time: '16:30', isAvailable: true },
+          ],
+        },
+      },
+    ],
+    reviews: [
+      {
+        id: 'rev-kom-1',
+        author: 'Дмитрий В.',
+        rating: 5,
+        text: 'Отличная цена и качество прямо возле Комаровки.',
+        date: '22.12.2026',
+        masterName: 'Илья Громов',
+      },
+    ],
+  },
+  {
+    id: 'salon-grushevka-04',
+    name: 'Loft Hair Грушевка',
+    type: 'Салон красоты',
+    district: 'Грушевка',
+    address: 'пр-т Дзержинского, 15',
+    coordinates: { lat: 53.8866, lng: 27.5152 },
+    rating: 4.9,
+    reviewsCount: 74,
+    photoUrl: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80',
+    masters: [
+      {
+        id: 'm-gru-1',
+        name: 'Мария Соколова',
+        avatarUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80',
+        grade: 'Топ-мастер',
+        rating: 4.9,
+        specialization: 'Колористика и каскадные стрижки',
+        services: [
+          { name: 'Женская стрижка', priceByn: 55, durationMinutes: 60 },
+          { name: 'Окрашивание', priceByn: 85, durationMinutes: 110 },
+        ],
+        schedule: {
+          today: [
+            { time: '12:30', isAvailable: false },
+            { time: '15:00', isAvailable: true },
+            { time: '17:30', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '10:30', isAvailable: true },
+            { time: '13:30', isAvailable: true },
+            { time: '16:30', isAvailable: true },
+          ],
+        },
+      },
+      {
+        id: 'm-gru-2',
+        name: 'Никита Белов',
+        avatarUrl: 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=80',
+        grade: 'Мастер',
+        rating: 4.7,
+        specialization: 'Мужские стрижки и укладки',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 35, durationMinutes: 45 },
+          { name: 'Детская стрижка', priceByn: 25, durationMinutes: 30 },
+        ],
+        schedule: {
+          today: [
+            { time: '10:00', isAvailable: true },
+            { time: '11:30', isAvailable: true },
+            { time: '14:00', isAvailable: false },
+            { time: '18:00', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '11:00', isAvailable: true },
+            { time: '14:00', isAvailable: true },
+            { time: '16:00', isAvailable: true },
+          ],
+        },
+      },
+    ],
+    reviews: [
+      {
+        id: 'rev-gru-1',
+        author: 'Виктория Т.',
+        rating: 5,
+        text: 'Светлый салон рядом с метро, Мария сделала потрясающую стрижку.',
+        date: '10.12.2026',
+        masterName: 'Мария Соколова',
+      },
+    ],
+  },
+  {
+    id: 'salon-kamenka-05',
+    name: 'Стрижка+ Каменная Горка',
+    type: 'Парикмахерская',
+    district: 'Каменная Горка',
+    address: 'ул. Притыцкого, 93',
+    coordinates: { lat: 53.9068, lng: 27.4368 },
+    rating: 4.6,
+    reviewsCount: 163,
+    photoUrl: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80',
+    masters: [
+      {
+        id: 'm-kam-1',
+        name: 'Светлана Кравцова',
+        avatarUrl: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80',
+        grade: 'Топ-мастер',
+        rating: 4.8,
+        specialization: 'Семейный мастер, женские стрижки и окрашивание',
+        services: [
+          { name: 'Женская стрижка', priceByn: 45, durationMinutes: 50 },
+          { name: 'Окрашивание', priceByn: 70, durationMinutes: 90 },
+          { name: 'Детская стрижка', priceByn: 25, durationMinutes: 30 },
+        ],
+        schedule: {
+          today: [
+            { time: '09:30', isAvailable: true },
+            { time: '11:30', isAvailable: true },
+            { time: '14:00', isAvailable: true },
+            { time: '16:30', isAvailable: false },
+          ],
+          tomorrow: [
+            { time: '10:00', isAvailable: true },
+            { time: '13:00', isAvailable: true },
+            { time: '15:30', isAvailable: true },
+          ],
+        },
+      },
+      {
+        id: 'm-kam-2',
+        name: 'Андрей Жук',
+        avatarUrl: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80',
+        grade: 'Мастер',
+        rating: 4.5,
+        specialization: 'Мужские стрижки и оформление бороды',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 28, durationMinutes: 35 },
+          { name: 'Стрижка бороды', priceByn: 25, durationMinutes: 25 },
+        ],
+        schedule: {
+          today: [
+            { time: '10:30', isAvailable: true },
+            { time: '12:30', isAvailable: false },
+            { time: '15:30', isAvailable: true },
+            { time: '18:30', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '11:30', isAvailable: true },
+            { time: '14:30', isAvailable: true },
+          ],
+        },
+      },
+    ],
+    reviews: [
+      {
+        id: 'rev-kam-1',
+        author: 'Сергей Н.',
+        rating: 5,
+        text: 'Удобно записаться рядом с домом, без очередей.',
+        date: '05.12.2026',
+        masterName: 'Андрей Жук',
+      },
+    ],
+  },
+  {
+    id: 'salon-uruchye-06',
+    name: 'Nordic Barber Уручье',
+    type: 'Барбершоп',
+    district: 'Уручье',
+    address: 'пр-т Независимости, 177',
+    coordinates: { lat: 53.9452, lng: 27.6841 },
+    rating: 4.9,
+    reviewsCount: 89,
+    photoUrl: 'https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80',
+    masters: [
+      {
+        id: 'm-uru-1',
+        name: 'Роман Титов',
+        avatarUrl: 'https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=200&q=80',
+        grade: 'Арт-директор',
+        rating: 5.0,
+        specialization: 'Текстурные стрижки, опасная бритва',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 60, durationMinutes: 60 },
+          { name: 'Стрижка бороды', priceByn: 40, durationMinutes: 35 },
+        ],
+        schedule: {
+          today: [
+            { time: '11:00', isAvailable: true },
+            { time: '13:30', isAvailable: false },
+            { time: '16:30', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '10:30', isAvailable: true },
+            { time: '14:00', isAvailable: true },
+            { time: '18:00', isAvailable: true },
+          ],
+        },
+      },
+      {
+        id: 'm-uru-2',
+        name: 'Владислав Орлов',
+        avatarUrl: 'https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=200&q=80',
+        grade: 'Топ-мастер',
+        rating: 4.8,
+        specialization: 'Фейд и детские стрижки',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 45, durationMinutes: 45 },
+          { name: 'Детская стрижка', priceByn: 30, durationMinutes: 35 },
+        ],
+        schedule: {
+          today: [
+            { time: '10:00', isAvailable: true },
+            { time: '12:00', isAvailable: true },
+            { time: '15:00', isAvailable: false },
+            { time: '17:30', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '11:00', isAvailable: true },
+            { time: '13:30', isAvailable: true },
+          ],
+        },
+      },
+    ],
+    reviews: [
+      {
+        id: 'rev-uru-1',
+        author: 'Алексей Р.',
+        rating: 5,
+        text: 'Лучший барбершоп в Уручье. Роман знает своё дело.',
+        date: '27.12.2026',
+        masterName: 'Роман Титов',
+      },
+    ],
+  },
+  {
+    id: 'salon-malinovka-07',
+    name: 'Studio Блик Малиновка',
+    type: 'Салон красоты',
+    district: 'Малиновка',
+    address: 'ул. Есенина, 76',
+    coordinates: { lat: 53.8512, lng: 27.4754 },
+    rating: 4.7,
+    reviewsCount: 64,
+    photoUrl: 'https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80',
+    masters: [
+      {
+        id: 'm-mal-1',
+        name: 'Дарья Новикова',
+        avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+        grade: 'Топ-мастер',
+        rating: 4.8,
+        specialization: 'Балаяж, тонирование, женские стрижки',
+        services: [
+          { name: 'Женская стрижка', priceByn: 50, durationMinutes: 60 },
+          { name: 'Окрашивание', priceByn: 80, durationMinutes: 100 },
+        ],
+        schedule: {
+          today: [
+            { time: '10:00', isAvailable: true },
+            { time: '13:00', isAvailable: true },
+            { time: '16:00', isAvailable: false },
+          ],
+          tomorrow: [
+            { time: '11:00', isAvailable: true },
+            { time: '14:30', isAvailable: true },
+            { time: '17:00', isAvailable: true },
+          ],
+        },
+      },
+      {
+        id: 'm-mal-2',
+        name: 'Кирилл Петров',
+        avatarUrl: 'https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=200&q=80',
+        grade: 'Мастер',
+        rating: 4.6,
+        specialization: 'Мужские и детские стрижки',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 30, durationMinutes: 40 },
+          { name: 'Детская стрижка', priceByn: 25, durationMinutes: 30 },
+        ],
+        schedule: {
+          today: [
+            { time: '11:00', isAvailable: true },
+            { time: '14:30', isAvailable: true },
+            { time: '18:00', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '10:30', isAvailable: true },
+            { time: '13:00', isAvailable: false },
+            { time: '16:00', isAvailable: true },
+          ],
+        },
+      },
+    ],
+    reviews: [
+      {
+        id: 'rev-mal-1',
+        author: 'Наталья Л.',
+        rating: 5,
+        text: 'Приятные цены и внимательный персонал.',
+        date: '11.12.2026',
+        masterName: 'Дарья Новикова',
+      },
+    ],
+  },
+  {
+    id: 'salon-vostok-08',
+    name: 'Forma Маяк Минска',
+    type: 'Салон красоты',
+    district: 'Восток',
+    address: 'ул. Петра Мстиславца, 11',
+    coordinates: { lat: 53.9324, lng: 27.6512 },
+    rating: 4.9,
+    reviewsCount: 121,
+    photoUrl: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80',
+    masters: [
+      {
+        id: 'm-vos-1',
+        name: 'Алина Мельник',
+        avatarUrl: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80',
+        grade: 'Арт-директор',
+        rating: 5.0,
+        specialization: 'Авторские стрижки и премиум-окрашивание',
+        services: [
+          { name: 'Женская стрижка', priceByn: 80, durationMinutes: 70 },
+          { name: 'Окрашивание', priceByn: 90, durationMinutes: 120 },
+          { name: 'Мужская стрижка', priceByn: 55, durationMinutes: 50 },
+        ],
+        schedule: {
+          today: [
+            { time: '12:00', isAvailable: true },
+            { time: '15:00', isAvailable: true },
+            { time: '18:00', isAvailable: false },
+          ],
+          tomorrow: [
+            { time: '10:00', isAvailable: true },
+            { time: '13:30', isAvailable: true },
+            { time: '16:30', isAvailable: true },
+          ],
+        },
+      },
+      {
+        id: 'm-vos-2',
+        name: 'Егор Власов',
+        avatarUrl: 'https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=200&q=80',
+        grade: 'Топ-мастер',
+        rating: 4.8,
+        specialization: 'Мужские стрижки и оформление бороды',
+        services: [
+          { name: 'Мужская стрижка', priceByn: 50, durationMinutes: 50 },
+          { name: 'Стрижка бороды', priceByn: 35, durationMinutes: 35 },
+        ],
+        schedule: {
+          today: [
+            { time: '10:30', isAvailable: true },
+            { time: '13:00', isAvailable: false },
+            { time: '16:00', isAvailable: true },
+            { time: '19:00', isAvailable: true },
+          ],
+          tomorrow: [
+            { time: '11:30', isAvailable: true },
+            { time: '14:30', isAvailable: true },
+          ],
+        },
+      },
+    ],
+    reviews: [
+      {
+        id: 'rev-vos-1',
+        author: 'Ирина С.',
+        rating: 5,
+        text: 'Стильный интерьер в Маяке Минска, Алина — настоящий профи.',
+        date: '28.12.2026',
+        masterName: 'Алина Мельник',
+      },
+    ],
+  },
+];
